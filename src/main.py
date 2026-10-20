@@ -10,7 +10,7 @@ def process_command(event=None):
     output_text.insert(tk.END, f"vfs:> {raw_input}\n")
 
     parts = raw_input.split()
-    command = parts if parts else ""
+    command = parts[0] if parts else ""
     arguments = parts[1:]
 
     if command == "exit":
